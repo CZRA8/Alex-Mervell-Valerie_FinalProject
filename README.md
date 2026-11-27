@@ -58,7 +58,7 @@ Given more time, we would be interested in developing the project into a more im
 2. Processing Foundation. *p5.sound Library Reference*. https://p5js.org/reference/p5.sound/
 3. Roads, C. (1996). *The Computer Music Tutorial*. MIT Press. (Referenced for two-oscillator additive harmonic layering: triangle fundamental + octave sine overtone).
 4. Collopy, F. (2000). "Color, Form, and Motion: Dimensions of a Musical Art of Light." (Referenced for mapping chromatic pitch classes to a 360° hue wheel).
-5. Loy, G. (1985). "Musicians Make a Standard: The MIDI Phenomenon." *Computer Music Journal*, 9(4), 8–26. MIT Press. (Referenced for polyphonic voice assignment limits in digital synthesizers and why stealing the earliest-triggered active voice minimizes audible artifacts when voice limits are reached.)
+5. Loy, G. (1985). "Musicians Make a Standard: The MIDI Phenomenon." *Computer Music Journal*. MIT Press. (Referenced for polyphonic voice assignment limits in digital synthesizers and why stealing the earliest-triggered active voice minimizes audible artifacts when voice limits are reached.)
 
 ---
 
