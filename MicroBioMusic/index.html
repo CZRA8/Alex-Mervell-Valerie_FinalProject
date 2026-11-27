@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MicroBioMusic</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.4/p5.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.4/addons/p5.sound.min.js"></script>
+<script src="https://unpkg.com/ml5@1/dist/ml5.min.js"></script>
+
+<style>
+  body {
+    margin: 0;
+    background: #05050a;
+    color: #cfd3e6;
+    font: 13px Helvetica, Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 12px;
+  }
+
+  #stage canvas {
+    display: block;
+    border-radius: 6px;
+  }
+
+  #keys {
+    display: flex;
+    gap: 4px;
+    margin: 10px 0;
+  }
+
+  #keys button {
+    width: 52px;
+    height: 46px;
+    border: 0;
+    border-radius: 6px;
+    font-weight: 700;
+    cursor: pointer;
+    opacity: .75;
+  }
+
+  #keys button.on {
+    opacity: 1;
+    box-shadow: 0 0 14px currentColor;
+    transform: translateY(2px);
+  }
+
+  #sliders {
+    display: grid;
+    grid-template-columns: repeat(3, 260px);
+    gap: 6px 18px;
+    margin-bottom: 8px;
+  }
+
+  #sliders label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  #sliders span {
+    width: 96px;
+  }
+
+  #sliders input {
+    flex: 1;
+  }
+
+  #sliders output {
+    width: 32px;
+    text-align: right;
+  }
+
+  #stats, #help {
+    opacity: .7;
+    text-align: center;
+    line-height: 1.6;
+  }
+</style>
+</head>
+
+<body>
+
+<div id="stage"></div>
+<div id="keys"></div>
+<div id="sliders"></div>
+
+<div id="stats"></div>
+
+<script src="sketch.js"></script>
+
+</body>
+</html>
